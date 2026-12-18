@@ -1,0 +1,56 @@
+BLOODLINK PROPRIETARY LICENSE
+Copyright (c) 2026 Satya Narayan Sahu. All rights reserved.
+
+This repository and the BLOODLINK platform - including all source code,
+documentation, designs, database schemas, API contracts, graphics and other
+assets - are the exclusive property of Satya Narayan Sahu (the "Copyright
+Holder") and are protected by copyright law and international treaties.
+
+1. LIMITED PERMISSION TO VIEW
+   The material is made visible in a public repository for demonstration and
+   evaluation only. Viewing it does not grant any license to use it.
+
+2. NO LICENSE TO USE
+   No person or entity other than developers explicitly authorized in writing
+   by the Copyright Holder may use, run, deploy, host, copy, reproduce,
+   modify, adapt, translate, merge, publish, distribute, sublicense, sell,
+   rent, lease, lend or create derivative works from this software or any
+   part of it.
+
+3. COMMERCIAL USE REQUIRES PERMISSION
+   Any commercial use, integration into another product, or use to provide a
+   service requires prior written permission from the Copyright Holder.
+
+4. DOWNLOADS AND CONTRIBUTIONS
+   Downloading, cloning or forking this repository does not transfer any
+   rights. Contributions are accepted only from permitted developers and are
+   assigned to the Copyright Holder unless agreed otherwise in writing.
+
+5. ATTRIBUTION
+   The "Powered by SNSX" attribution and the copyright notices in this
+   repository are part of the identity of the platform. They must remain
+   intact in any copy used under an authorized permission.
+
+6. PERMISSION REQUESTS
+   Requests for any use beyond viewing must be made in writing to the
+   Copyright Holder: github.com/sahusatya2008
+
+7. TERMINATION
+   Any permission granted terminates automatically if these terms are
+   violated. On termination, all copies must be destroyed.
+
+NO WARRANTY
+THE SOFTWARE AND MATERIAL ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND
+NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.
+
+MEDICAL NOTICE
+BLOODLINK is not a medical device, an emergency service, or a source of
+clinical decisions. Blood-group compatibility data in this repository is
+educational reference data only. Final compatibility testing, donor
+screening and transfusion decisions must be made by qualified medical
+professionals at a licensed hospital or blood bank.

@@ -1,0 +1,14 @@
+BLOODLINK
+Copyright (c) 2026 Satya Narayan Sahu. All rights reserved.
+
+This product is proprietary. Permission is required for any use, copying,
+modification, deployment or commercial use. See LICENSE.
+
+"Powered by SNSX" is a permanent attribution of the BLOODLINK platform. It is
+rendered on every page by the root layout and its removal is detected by
+frontend/scripts/verify-branding.mjs (run automatically before every frontend
+build and in CI).
+
+BLOODLINK is not an emergency service or a medical device. Blood-group
+information is educational only; clinical decisions belong to qualified
+medical professionals.

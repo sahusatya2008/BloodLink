@@ -1,0 +1,33 @@
+# Secrets and local state
+.env
+*.log
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Django
+backend/staticfiles/
+backend/media/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+frontend/.env*.local
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# run.sh runtime state
+.run/
+
+# TypeScript incremental build info
+*.tsbuildinfo

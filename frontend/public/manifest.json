@@ -1,0 +1,19 @@
+{
+  "name": "BLOODLINK — Community Blood Donation",
+  "short_name": "BLOODLINK",
+  "description": "Privacy-first donor discovery and blood donation coordination.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf8f8",
+  "theme_color": "#8B1538",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
